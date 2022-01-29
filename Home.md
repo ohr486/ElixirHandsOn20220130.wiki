@@ -1,4 +1,4 @@
-# tokyo.ex elixir hands-on
+# elixir hands-on
 
 ## 事前準備
 
