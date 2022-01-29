@@ -16,3 +16,9 @@
 
 
 ## CI設定
+
+## 参考
+
+[デモアプリのリポジトリ](https://github.com/ohr486/tokyoex15_demo)
+
+[デモアプリのCircleCIのproject](https://app.circleci.com/pipelines/github/ohr486/tokyoex15_demo)
