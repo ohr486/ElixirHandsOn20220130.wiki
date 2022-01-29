@@ -18,7 +18,15 @@
 
 [05.phxアプリの起動](05.phxアプリの起動)
 
+[06.testの実行](06.testの実行)
+
 ## CI設定
+
+07.githubへのpush
+
+08.circleciのプロジェクトセットアップ
+
+09.circleciのconfig作成
 
 ## 参考
 
