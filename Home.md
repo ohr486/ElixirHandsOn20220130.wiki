@@ -22,11 +22,11 @@
 
 ## CI設定 ※githubのアカウントを持っていない場合はskip
 
-07.githubへのpush
+[07.githubへのpush](07.githubへのpush)
 
-08.circleciのconfig作成
+[08.circleciのconfig作成](08.circleciのconfig作成)
 
-09.circleciのプロジェクトセットアップ
+[09.circleciのプロジェクトセットアップ](09.circleciのプロジェクトセットアップ)
 
 ## 応用
 
