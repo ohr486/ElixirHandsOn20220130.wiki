@@ -24,9 +24,13 @@
 
 07.githubへのpush
 
-08.circleciのプロジェクトセットアップ
+08.circleciのconfig作成
 
-09.circleciのconfig作成
+09.circleciのプロジェクトセットアップ
+
+## 応用
+
+10.circleciのCIバッジ表示
 
 ## 参考
 
