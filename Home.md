@@ -32,6 +32,8 @@
 
 [10.circleciのCIバッジ表示](10.circleciのCIバッジ表示)
 
+[11.追加のお題](11.追加のお題)
+
 ## 参考
 
 [デモアプリのリポジトリ](https://github.com/ohr486/tokyoex15_demo)
