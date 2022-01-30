@@ -4,7 +4,7 @@
 
 [00.dockerインストール](00.dockerインストール)
 
-[01.githubリポジトリ作成](01.githubリポジトリ作成)
+[01.githubリポジトリ作成](01.githubリポジトリ作成) ※githubのアカウントを持っていない場合はskip
 
 ## dockerイメージ作成
 
@@ -20,7 +20,7 @@
 
 [06.testの実行](06.testの実行)
 
-## CI設定
+## CI設定 ※githubのアカウントを持っていない場合はskip
 
 07.githubへのpush
 
