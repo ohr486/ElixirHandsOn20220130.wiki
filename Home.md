@@ -30,7 +30,7 @@
 
 ## 応用
 
-10.circleciのCIバッジ表示
+[10.circleciのCIバッジ表示](10.circleciのCIバッジ表示)
 
 ## 参考
 
